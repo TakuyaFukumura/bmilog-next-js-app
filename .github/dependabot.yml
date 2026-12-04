@@ -12,7 +12,7 @@ updates:
       time: "09:00"
       timezone: "Asia/Tokyo"
     # プルリクエストの制限数
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
     # コミットメッセージ設定
     commit-message:
       prefix: "github-actions"
